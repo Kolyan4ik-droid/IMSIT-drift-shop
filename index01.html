@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Изменен заголовок страницы с указанием автора -->
+    <title>Хомченко Н.С. — Диски, Шины и Готовые киты</title>
+    <!-- Привязка единого файла стилей style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-strip">
+        <div class="container">
+            <span>🏁 <strong>СКЛАД КОЛЁС И ШИН:</strong> ОТПРАВКА ТК В ДЕНЬ ОПЛАТЫ</span>
+            <span>ТЕЛ: +7 (918) 666-77-77 • БОКС №13</span>
+        </div>
+    </div>
+
+    <header>
+        <div class="container nav-wrap">
+            <a href="index.html" class="logo">
+                <img src="ggr.png" alt="Логотип" style="height: 40px; width: 40px; object-fit: contain; border-radius: 6px;">
+                <div>IMSIT<span>DRIFT</span></div>
+            </a>
+            <!-- Единое меню сайта -->
+            <nav>
+                <a href="index.html">Главная (Страница 1)</a>
+                <a href="index01.html" class="active">Диски, Шины &amp; Киты (Страница 2)</a>
+                <a href="index02.html">Каталог &amp; Заказ (Страница 3)</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Внутренняя навигация по якорям таблицы -->
+    <section class="section" style="background: linear-gradient(rgba(11, 12, 14, 0.85), rgba(11, 12, 14, 0.92)), url('5.jpg') center/cover no-repeat;">
+        <div class="container">
+            <div class="sec-head">
+                <h2 class="sec-title">Диски, Дрифт-Шины и Готовые сетапы</h2>
+                <p class="sec-desc">Лёгкая ковка с глубокой полкой, держаковые полуслики на переднюю ось и дымные шины на заднюю.</p>
+            </div>
+
+            <!-- Якорные ссылки для быстрого перехода к нужной таблице -->
+            <div class="platforms" style="margin-bottom: 30px;">
+                <a href="#disks" class="btn-sec">↓ Таблица: Кованые диски</a>
+                <a href="#tires" class="btn-sec">↓ Таблица: Спортивные шины</a>
+                <a href="#setups" class="btn-sec">↓ Готовые дрифт-киты</a>
+            </div>
+          
+            <!-- Таблица 1: Диски (данные заполнены по тематике проекта) -->
+            <div id="disks" class="table-card">
+                <div class="table-title">Кованые диски и разварки в наличии</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Бренд и модель</th>
+                            <th>Тип диска</th>
+                            <th>Параметры (Диаметр / Ширина / Вылет)</th>
+                            <th>Сверловка (PCD)</th>
+                            <th>Наличие</th>
+                            <th>Цена (компл. 4 шт.)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Work Meister S1 3P</strong></td>
+                            <td>3-составная ковка с полкой</td>
+                            <td>R18 | Перед 9.5J ET+12 / Зад 10.5J ET+15</td>
+                            <td>5x114.3 (JDM)</td>
+                            <td><span class="low-stock">● 1 комплект</span></td>
+                            <td><strong>145 000 ₽</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Rays Volk Racing TE37</strong></td>
+                            <td>Моноблок ковка (Бронза)</td>
+                            <td>R17 | 9.0J ET+22 в круг</td>
+                            <td>5x114.3 / 5x120</td>
+                            <td><span class="in-stock">● В наличии</span></td>
+                            <td><strong>128 000 ₽</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>BBS RS / Style 5</strong></td>
+                            <td>Разборные с полированной полкой</td>
+                            <td>R17 | Перед 8.5J ET+13 / Зад 10.0J ET+18</td>
+                            <td>5x120 (BMW)</td>
+                            <td><span class="in-stock">● В наличии</span></td>
+                            <td><strong>76 000 ₽</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>ВСМПО Солярис / Авиатехнология</strong></td>
+                            <td>Сверхлёгкая ковка (4.9 кг)</td>
+                            <td>R14 | 6.0J ET+35</td>
+                            <td>4x98 (ВАЗ)</td>
+                            <td><span class="in-stock">● В наличии (2 компл.)</span></td>
+                            <td><strong>26 000 ₽</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Разварки Жигули (Сталь)</strong></td>
+                            <td>Широкие штампы с полкой</td>
+                            <td>R14 | Перед 8.0J / Зад 8.5J</td>
+                            <td>4x98 (ВАЗ под фендера)</td>
+                            <td><span class="in-stock">● В наличии (4 компл.)</span></td>
+                            <td><strong>12 500 ₽</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Таблица 2: Шины (цвета ячеек приведены к единому стилю) -->
+            <div id="tires" class="table-card">
+                <div class="table-title">Спортивные шины и зимний шип</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Бренд и модель шины</th>
+                            <th>Класс / Treadwear</th>
+                            <th>Доступные размеры</th>
+                            <th>Рекомендуемая ось</th>
+                            <th>Наличие</th>
+                            <th>Цена (за пару 2 шт.)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Nankang NS-2R</strong></td>
+                            <td>Полуслик (TW 120)</td>
+                            <td>225/45 R17, 235/40 R18</td>
+                            <td>Передняя ось (максимальный держак)</td>
+                            <td><span class="in-stock">● Много на складе</span></td>
+                            <td><strong>19 800 ₽</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Zestino Gredge 07RS</strong></td>
+                            <td>Спортивный полуслик (TW 140)</td>
+                            <td>235/40 R17, 255/35 R18</td>
+                            <td>Перед / Зад (боевые заезды)</td>
+                            <td><span class="in-stock">● В наличии</span></td>
+                            <td><strong>22 400 ₽</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Westlake Sport RS</strong></td>
+                            <td>Дрифт-шина (TW 240)</td>
+                            <td>235/40 R18, 265/35 R18</td>
+                            <td>Задняя ось (много дыма, не кускуется)</td>
+                            <td><span class="in-stock">● Много на складе</span></td>
+                            <td><strong>17 400 ₽</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>НИИШП Ралли-2000 / Nokian</strong></td>
+                            <td>Боевой зимний шип 1.5 мм</td>
+                            <td>175/70 R13, 185/65 R14</td>
+                            <td>Зимний дрифт на Жигулях</td>
+                            <td><span class="in-stock">● В наличии (8 пар)</span></td>
+                            <td><strong>14 000 ₽</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок готовых сборок -->
+    <section id="setups" class="section" style="background: linear-gradient(rgba(11, 12, 14, 0.85), rgba(11, 12, 14, 0.92)), url('6.jpg') center/cover no-repeat;">
+        <div class="container">
+            <div class="sec-head">
+                <h2 class="sec-title">Готовые сетапы под ключ</h2>
+                <p class="sec-desc">Собранные инженерами комплекты деталей со скидкой 10% — бери и ставь в гараже.</p>
+            </div>
+           
+            <div class="builds-grid">
+                <div class="build-card">
+                    <div class="sub">Пакет «Боевая Классика» • ВАЗ 2101–2107</div>
+                    <h3>Зимний / Летний Дрифт-Кит</h3>
+                    <ul>
+                        <li>Рычаги «Красноярский выворот» Stage 2 + сошки</li>
+                        <li>Противоотливной поддон ClubTurbo (красный)</li>
+                        <li>Гидроручник DK Lab с цилиндром Wilwood</li>
+                        <li>Фендера NoName +70 мм + разварки R14 8.5J</li>
+                    </ul>
+                    <div class="card-foot">
+                        <div class="price-tag">36 900 ₽ <small>Выгода 4 000 ₽</small></div>
+                        <a href="index02.html#order" class="btn-main">Забрать кит</a>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="sub">Пакет «Стрит-Корч» • BMW E36 / E46</div>
+                    <h3>Угол и Охлаждение</h3>
+                    <ul>
+                        <li>Кит передней подвески Wisefab Lock Kit (65°)</li>
+                        <li>Толстый алюминиевый радиатор Mishimoto 52 мм</li>
+                        <li>Ковш Bride Zeta III + 4-точечные ремни Takata</li>
+                        <li>Пара полусликов Nankang NS-2R на морду</li>
+                    </ul>
+                    <div class="card-foot">
+                        <div class="price-tag">154 000 ₽ <small>Выгода 14 400 ₽</small></div>
+                        <a href="index02.html#order" class="btn-main">Забрать кит</a>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="sub">Пакет «JDM Pro-Am» • JZX90 / JZX100 / Silvia</div>
+                    <h3>Буст, Койлы и Ковка</h3>
+                    <ul>
+                        <li>Фуллтап койловеры BC Racing BR Series</li>
+                        <li>Набор датчиков Defi Advance BF (Буст/Давка/Темп)</li>
+                        <li>Замшевый руль Nardi Deep Corn 350 мм</li>
+                        <li>Пара дымной резины Westlake Sport RS 265/35 R18</li>
+                    </ul>
+                    <div class="card-foot">
+                        <div class="price-tag">108 000 ₽ <small>Выгода 11 300 ₽</small></div>
+                        <a href="index02.html#order" class="btn-main">Забрать кит</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <p><strong>IMSIT DRIFT GARAGE</strong> — Тюнинг, автоспорт, диски и шины для дрифта.</p>
+                <div class="external-links" style="margin-top: 10px;">
+                    <span>Внешние источники: </span>
+                    <a href="https://vdrifte.ru/" target="_blank">Российская Дрифт Серия (RDS)</a>
+                    <a href="http://htmlbook.ru/practical" target="_blank">Справочник HTML/CSS</a>
+                </div>
+            </div>
+            <div>
+                <p>Выполнил: <strong>Хомченко Н.С.</strong> • Учебный проект (HTML5 + CSS3) • 2026 г.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хомченко Н.С. — Каталог запчастей и Оформление заказа</title>
+    <!-- Подключаем единый файл стилей style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-strip">
+        <div class="container">
+            <span>🏁 <strong>КАТАЛОГ ТЮНИНГА И ЗАКАЗ:</strong> ДВИГАТЕЛЬ • ВЫВОРОТ • САЛОН • ОБВЕСЫ</span>
+            <span>ТЕЛ: +7 (918) 666-77-77 • БОКС №13</span>
+        </div>
+    </div>
+
+    <header>
+        <div class="container nav-wrap">
+            <a href="index.html" class="logo">
+                <img src="ggr.png" alt="Логотип" style="height: 40px; width: 40px; object-fit: contain; border-radius: 6px;">
+                <div>IMSIT<span>DRIFT</span></div>
+            </a>
+            <nav>
+                <a href="index.html">Главная (Страница 1)</a>
+                <a href="index01.html">Диски, Шины &amp; Киты (Страница 2)</a>
+                <a href="index02.html" class="active">Каталог &amp; Заказ (Страница 3)</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Табличный макет из Задания 4 (Шапка, Боковое меню, Основной контент с окном прокрутки, Правая колонка, Подвал) -->
+    <div class="container">
+        <table class="layout-table">
+            <tr>
+                <td style="width: 120px; text-align: center; vertical-align: middle;">
+                    <img src="ggr.png" alt="Эмблема" height="80">
+                </td>
+                <td colspan="2" style="vertical-align: middle; background: #12141a;">
+                    <div class="textstyle0">Сайт Хомченко Н.С. — Каталог IMSIT DRIFT GARAGE</div>
+                </td>
+            </tr>
+            <tr>
+                <!-- Левая колонка: Меню навигации -->
+                <td class="sidebar-menu">
+                    <div class="textstyle1" style="padding: 10px;">Меню сайта</div>
+                    <a href="index.html">1. Главная страница</a>
+                    <a href="index01.html">2. Диски и Шины</a>
+                    <a href="#engine">→ Двигатель &amp; Турбо</a>
+                    <a href="#suspension">→ Выворот &amp; Стойки</a>
+                    <a href="#interior">→ Ковши &amp; Ремни</a>
+                    <a href="#body">→ Обвесы &amp; Фендера</a>
+                    <a href="#order">→ Оформить заказ</a>
+                </td>
+
+                <!-- Центральная колонка: Основной контент + окно с прокруткой (.layer) + картинки в новом окне -->
+                <td>
+                    <p class="textstyle1">Правила эксплуатации и подбора дрифт-комплектующих</p>
+                    
+                    <!-- Окно с прокруткой из задания 4 -->
+                    <div class="layer">
+                        <p class="textstyle3">Технический регламент и рекомендации по установке (Окно с прокруткой):</p>
+                        <p class="textstyle4">1. Перед установкой рычагов увеличенного выворота («Красноярский выворот» или Wisefab) обязательно проверьте состояние шаровых опор, рулевых наконечников и лонжеронов кузова. После монтажа необходимо выставить углы установки колёс (сход-развал): рекомендуемый кастор от 7° до 9°, развал от -3.5° до -5°.</p>
+                        <p class="textstyle4">2. При эксплуатации автомобиля в затяжных дугах на высоких оборотах стандартный масляный поддон не обеспечивает стабильного давления масла. Установка противоотливного картера ClubTurbo с внутренними перегородками обязательна для сохранения ресурса шатунных и коренных вкладышей.</p>
+                        <p class="textstyle4">3. Гидравлический ручной тормоз с цилиндром Wilwood 0.625" врезается в задний тормозной контур с использованием армированных магистралей. Запрещается использовать гидроручник как стояночный тормоз на длительное время во избежание перепускания манжет главного цилиндра.</p>
+                        <p class="textstyle4">4. Все спортивные ковши (Bride Zeta III) и 4-точечные ремни безопасности (Takata Race 4) должны крепиться исключительно к силовым элементам кузова с использованием закладных пластин толщиной не менее 3 мм.</p>
+                    </div>
+
+                    <p class="textstyle2">Нажмите на фото проекта, чтобы открыть рисунок в другом окне (_blank)</p>
+                    <p style="text-align: center;">
+                        <a href="1.jpg" target="_blank"><img style="border: 2px solid #ff381e; border-radius: 5px; margin: 5px;" src="1.jpg" height="120" alt="Проект 1"></a>
+                        <a href="2.jpg" target="_blank"><img style="border: 2px solid #ff381e; border-radius: 5px; margin: 5px;" src="2.jpg" height="120" alt="Проект 2"></a>
+                    </p>
+                </td>
+
+                <!-- Правая колонка: Дополнительная информация и акции -->
+                <td class="right-ads">
+                    <div class="textstyle3" style="color: var(--neon-amber);">Акции бокса №13</div>
+                    <p class="textstyle4">🔥 При покупке комплекта рычагов и гидроручника — скидка 10% на установку в нашем сервисе.</p>
+                    <p class="textstyle4">📦 Бесплатная упаковка и доставка до терминала СДЭК при заказе от 15 000 ₽.</p>
+                    <p class="textstyle4">🛠 Бесплатная консультация механика по свапу 16V в классику и 1JZ/2JZ в BMW.</p>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3" style="text-align: center; background: #0d0f14;">
+                    <a href="http://htmlbook.ru/practical" target="_blank" style="color: var(--neon-lime); text-decoration: none;"><b>Перейти к учебнику online (HTMLBook)</b></a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- 1. ДВИГАТЕЛЬ И ТУРБО -->
+    <section id="engine" class="section" style="background: linear-gradient(rgba(11, 12, 14, 0.85), rgba(11, 12, 14, 0.92)), url('1.jpg') center/cover no-repeat;">
+        <div class="container">
+            <div class="sec-head">
+                <h2 class="sec-title">1. Двигатель, Охлаждение и Турбо</h2>
+                <p class="sec-desc">Защита от масляного голодания в дуге, фронтальные интеркулеры и турбокомпрессоры под высокий буст.</p>
+            </div>
+            
+            <div class="grid-cards">
+                <div class="card">
+                    <div>
+                        <div class="card-badges">
+                            <span class="b-brand">ClubTurbo</span>
+                            <span class="b-car tag-vaz">ВАЗ 2101–2107</span>
+                        </div>
+                        <h3>Противоотливной масляный поддон</h3>
+                        <p>Увеличенный объём картера с внутренними перегородками и противоотливными шторками.</p>
+                        <div class="tech-box">
+                            <div><strong>Материал:</strong> сталь 2.0 мм</div>
+                            <div><strong>Покрытие:</strong> порошковая эмаль</div>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="price-tag">5 900 ₽ <small>● В наличии (7 шт.)</small></div>
+                        <a href="#order" class="btn-card">Заказать</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <div class="card-badges">
+                            <span class="b-brand">ClubTurbo</span>
+                            <span class="b-car tag-vaz">ВАЗ 16V в Классику</span>
+                        </div>
+                        <h3>Кит переноса системы охлаждения (Свап 16V)</h3>
+                        <p>Полный комплект для установки 16-клапанного мотора Приоры/2112 в классику без резки щита.</p>
+                        <div class="tech-box">
+                            <div><strong>Патрубки:</strong> 4-слойный силикон</div>
+                            <div><strong>Фланец ГБЦ:</strong> алюминий Д16Т</div>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="price-tag">6 800 ₽ <small>● В наличии (4 шт.)</small></div>
+                        <a href="#order" class="btn-card">Заказать</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <div class="card-badges">
+                            <span class="b-brand">Garrett Motion</span>
+                            <span class="b-car tag-jdm">JDM / 1JZ / SR20</span>
+                        </div>
+                        <h3>Турбина Garrett GTX2867R Gen II</h3>
+                        <p>Керамический шарикоподшипник и кованая крыльчатка Billet. Стабильные 450+ л.с.</p>
+                        <div class="tech-box">
+                            <div><strong>Горячая часть:</strong> A/R 0.64, T25</div>
+                            <div><strong>Потенциал:</strong> 275 – 475 л.с.</div>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="price-tag">118 000 ₽ <small>● В наличии (1 шт.)</small></div>
+                        <a href="#order" class="btn-card">Заказать</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <div class="card-badges">
+                            <span class="b-brand">Mishimoto</span>
+                            <span class="b-car tag-bmw">BMW E36 / E46</span>
+                        </div>
+                        <h3>Толстый алюминиевый радиатор 52 мм</h3>
+                        <p>Трёхрядный цельноалюминиевый радиатор для моторов M50/M52/M54.</p>
+                        <div class="tech-box">
+                            <div><strong>Толщина ядра:</strong> 52 мм (3 ряда)</div>
+                            <div><strong>Сварка:</strong> аргонодуговая TIG</div>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="price-tag">24 500 ₽ <small>● В наличии (3 шт.)</small></div>
+                        <a href="#order" class="btn-card">Заказать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ВЫВОРОТ И ПОДВЕСКА -->
+    <section id="suspension" class="section" style="background: linear-gradient(rgba(11, 12, 14, 0.85), rgba(11, 12, 14, 0.92)), url('2.jpg') center/cover no-repeat;">
+        <div class="container">
+            <div class="sec-head">
+                <h2 class="sec-title">2. Выворот, Койловеры и Гидроручник</h2>
+            </div>
+            <div class="grid-cards">
+                <div class="card">
+                    <div>
+                        <div class="card-badges">
+                            <span class="b-brand">Красноярский выворот</span>
+                            <span class="b-car tag-vaz">ВАЗ 2101–2107</span>
+                        </div>
+                        <h3>Трубчатые рычаги «Stage 2»</h3>
+                        <p>Увеличивают кастор до 8°, расширяют переднюю колею на +30 мм.</p>
+                        <div class="tech-box"><div><strong>Труба:</strong> бесшовная 27x3 мм</div></div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="price-tag">9 800 ₽ <small>● В наличии</small></div>
+                        <a href="#order" class="btn-card">Заказать</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <div class="card-badges">
+                            <span class="b-brand">Wisefab</span>
+                            <span class="b-car tag-bmw">BMW E36 / E46</span>
+                        </div>
+                        <h3>Lock Kit передней оси (65°)</h3>
+                        <p>Боевой комплект выворота стандарта RDS GP на спортивных ШС.</p>
+                        <div class="tech-box"><div><strong>Угол выворота:</strong> до 65 градусов</div></div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="price-tag">94 000 ₽ <small>● В наличии</small></div>
+                        <a href="#order" class="btn-card">Заказать</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <div class="card-badges">
+                            <span class="b-brand">BC Racing</span>
+                            <span class="b-car tag-jdm">JZX90 / JZX100</span>
+                        </div>
+                        <h3>Койловеры BR Series</h3>
+                        <p>Винтовая подвеска фуллтап с 30 регулировками жёсткости отбоя.</p>
+                        <div class="tech-box"><div><strong>Пружины:</strong> 14K перед / 10K зад</div></div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="price-tag">82 000 ₽ <small>● В наличии</small></div>
+                        <a href="#order" class="btn-card">Заказать</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <div class="card-badges">
+                            <span class="b-brand">DK Lab / Wilwood</span>
+                            <span class="b-car tag-uni">Универсальный</span>
+                        </div>
+                        <h3>Гидроручник Wilwood 0.625"</h3>
+                        <p>Вертикальная фрезерованная кулиса с обратным выжимом.</p>
+                        <div class="tech-box"><div><strong>Цилиндр:</strong> оригинал Wilwood</div></div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="price-tag">8 500 ₽ <small>● В наличии</small></div>
+                        <a href="#order" class="btn-card">Заказать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. САЛОН И 4. ОБВЕСЫ -->
+    <section id="interior" class="section" style="background: linear-gradient(rgba(11, 12, 14, 0.85), rgba(11, 12, 14, 0.92)), url('3.jpg') center/cover no-repeat;">
+        <div class="container">
+            <div class="sec-head">
+                <h2 class="sec-title">3. Салон и 4. Обвесы</h2>
+            </div>
+            <div class="grid-cards">
+                <div class="card">
+                    <div>
+                        <div class="card-badges"><span class="b-brand">TAKATA</span><span class="b-car tag-uni">Стрит / Трек</span></div>
+                        <h3>Ремни Takata Race 4 (Лайм)</h3>
+                        <p>4-точечные ремни шириной 3 дюйма с поворотным замком быстрого сброса.</p>
+                    </div>
+                    <div class="card-foot"><div class="price-tag">6 200 ₽</div><a href="#order" class="btn-card">Заказать</a></div>
+                </div>
+                <div class="card">
+                    <div>
+                        <div class="card-badges"><span class="b-brand">BRIDE</span><span class="b-car tag-uni">Универсальный</span></div>
+                        <h3>Ковш Bride Zeta III</h3>
+                        <p>Сверхлёгкий каркас из стеклопластика (6.8 кг) с глубокой боковой поддержкой.</p>
+                    </div>
+                    <div class="card-foot"><div class="price-tag">23 900 ₽</div><a href="#order" class="btn-card">Заказать</a></div>
+                </div>
+                <div class="card" id="body">
+                    <div>
+                        <div class="card-badges"><span class="b-brand">NoName Custom</span><span class="b-car tag-uni">Универсальные</span></div>
+                        <h3>Фендера +70 мм (4 шт.)</h3>
+                        <p>Гибкие расширители арок из ударопрочного АБС-пластика под заклёпки.</p>
+                    </div>
+                    <div class="card-foot"><div class="price-tag">4 300 ₽</div><a href="#order" class="btn-card">Заказать</a></div>
+                </div>
+                <div class="card">
+                    <div>
+                        <div class="card-badges"><span class="b-brand">ВФТС (VFTS)</span><span class="b-car tag-vaz">ВАЗ 2105 / 2107</span></div>
+                        <h3>Раллийный обвес ВФТС</h3>
+                        <p>Передняя «губа» с воздухозаборниками, 4 арки и спойлер на багажник.</p>
+                    </div>
+                    <div class="card-foot"><div class="price-tag">7 900 ₽</div><a href="#order" class="btn-card">Заказать</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ФОРМА ЗАКАЗА -->
+    <section id="order" class="section" style="background: linear-gradient(rgba(11, 12, 14, 0.85), rgba(11, 12, 14, 0.92)), url('7.jpg') center/cover no-repeat;">
+        <div class="container">
+            <div class="order-panel">
+                <h2 class="textstyle0" style="margin-bottom: 10px;">Оформить заказ / Подобрать конфиг</h2>
+                <p style="text-align: center; color: var(--text-muted); margin-bottom: 25px;">Оставь заявку: механик проверит совместимость запчастей под твой кузов и рассчитает доставку СДЭК.</p>
+                
+                <form action="#">
+                    <div class="form-row">
+                        <input type="text" placeholder="Имя или позывной пилота" required>
+                        <input type="tel" placeholder="Телефон или Telegram (@username)" required>
+                    </div>
+                    <div class="form-row">
+                        <select required>
+                            <option value="">Выбери платформу (автомобиль)</option>
+                            <option value="vaz">ВАЗ 2101–2107 (Классика)</option>
+                            <option value="bmw">BMW (E30 / E36 / E46 / E90)</option>
+                            <option value="jdm">JDM (Mark II / Chaser / Silvia / Altezza)</option>
+                        </select>
+                        <select>
+                            <option value="">Категория тюнинга</option>
+                            <option value="all">Комплексный заказ</option>
+                            <option value="engine">Двигатель и турбо</option>
+                            <option value="angle">Выворот и подвеска</option>
+                            <option value="interior">Салон и обвесы</option>
+                        </select>
+                    </div>
+                    <textarea rows="4" placeholder="Укажи нужные позиции..."></textarea>
+                    <button type="submit" class="btn-main" style="width: 100%; margin-top: 14px;">Отправить заявку в бокс №13</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <p><strong>IMSIT DRIFT GARAGE</strong> — Тюнинг, автоспорт, диски и шины для дрифта.</p>
+                <div class="external-links" style="margin-top: 10px;">
+                    <span>Внешние источники: </span>
+                    <a href="https://vdrifte.ru/" target="_blank">Российская Дрифт Серия (RDS)</a>
+                    <a href="http://htmlbook.ru/practical" target="_blank">Справочник HTML/CSS</a>
+                </div>
+            </div>
+            <div>
+                <p>Выполнил: <strong>Хомченко Н.С.</strong> • Учебный проект (HTML5 + CSS3) • 2026 г.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
